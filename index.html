@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>⏱️ Premium StopWatch</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Animated background particles -->
+    <div class="particles">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+    
+    <header class="app-header">
+      <h1 id="head1">
+        <i class="fas fa-stopwatch"></i>
+        Premium StopWatch
+        <div class="title-glow"></div>
+      </h1>
+    </header>  
+    <main class="main">  
+      <div class="first-div">
+        <div class="timer-container">
+          <div class="time-div">
+            <div class="time-segment">
+              <p id="hour">00</p>
+              <span class="time-label">Hours</span>
+            </div>
+            <div class="time-separator">:</div>
+            <div class="time-segment">
+              <p id="min">00</p>
+              <span class="time-label">Minutes</span>
+            </div>
+            <div class="time-separator">:</div>
+            <div class="time-segment">
+              <p id="sec">00</p>
+              <span class="time-label">Seconds</span>
+            </div>
+            <div class="time-separator">:</div>
+            <div class="time-segment">
+              <p id="msec">00</p>
+              <span class="time-label">Centisec</span>
+            </div>
+          </div>
+          
+          <div class="progress-ring">
+            <svg class="progress-ring-svg" width="200" height="200">
+              <circle class="progress-ring-circle-bg" cx="100" cy="100" r="90"></circle>
+              <circle class="progress-ring-circle" cx="100" cy="100" r="90"></circle>
+            </svg>
+          </div>
+        </div>
+
+        <div class="btn-div">
+          <button id="b1" class="btn lap-btn">
+            <i class="fas fa-flag"></i>
+            <span>Lap</span>
+          </button>
+          <button id="b2" class="btn start-btn">
+            <i class="fas fa-play"></i>
+            <span>Start</span>
+          </button>
+        </div>
+      </div>
+      <div class="second-div">
+        <div class="lap-header">
+          <h2 id="head2">
+            <i class="fas fa-list-ol"></i>
+            Lap Times
+          </h2>
+          <div class="lap-stats">
+            <span class="lap-count">0 Laps</span>
+          </div>
+        </div>
+        <div class="container">
+          <div class="lap-list-container">
+            <ol class="list"></ol>
+            <div class="empty-state">
+              <i class="fas fa-timer"></i>
+              <p>Start timing to record laps</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <div class="footer-content">
+        <p>⏱️ Premium StopWatch • Built with ❤️</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
